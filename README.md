@@ -52,6 +52,4 @@ Le code peut être partagé sous la forme d'un repo git, ou bien envoyé sous la
 
 ### API LLM
 
-Si jamais vous ne disposez pas d'accès à un LLM, nous vous suggérons d'utiliser l'API gratuite de [Mistral AI](https://console.mistral.ai/billing). Pour ce faire vous pouvez simplement créer un compte sur ``La plateforme >> facturation >> expérimenter gratuitement``
-
-![procédure mistral API](./img/image.png)
+Si jamais vous ne disposez pas d'accès à un LLM, pouvons vous en fournir une le temps du test technique. Dans ce cas contactez votre interlocuteur / interlocutrice du recrutement.
